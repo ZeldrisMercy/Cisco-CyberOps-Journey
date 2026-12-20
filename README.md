@@ -20,12 +20,13 @@ Navegue pelos módulos abaixo para acessar os meus *Tactical Field Reports*, res
 | **2. Security Monitoring** | [📁 Módulo 02: Cybersecurity Pro](./02-Cybersecurity-Pro/README.md) | [🧠 Quiz](./02-Cybersecurity-Pro/QUIZ.md) |
 | **3. Host-Based Analysis** | [📁 Módulo 03: Windows Fortress](./03-Windows-Fortress/README.md) | [🧠 Quiz](./03-Windows-Fortress/QUIZ.md) |
 | **4. Host-Based Analysis** | [📁 Módulo 04: Linux Fortress](./04-Linux-Fortress/README.md) | [🧠 Quiz](./04-Linux-Fortress/QUIZ.md) |
-| **5. Network Concepts** | [📁 Módulo 05: Net Protocols & Encapsulation](./05-Net-Protocols-&-Encapsulati.../README.md) | [🧠 Quiz](./05-Net-Protocols-&-Encapsulati.../QUIZ.md) |
+| **5. Network Concepts** | [📁 Módulo 05: Net Protocols & Encapsulation](./05-Net-Protocols-&-Encapsulation/README.md) | [🧠 Quiz](./05-Net-Protocols-&-Encapsulation/QUIZ.md) |
 | **6. Network Concepts** | [📁 Módulo 06: Ethernet n' IP](./06-Ethernet-n'-IP/README.md) | [🧠 Quiz](./06-Ethernet-n'-IP/QUIZ.md) |
 | **7. Network Concepts** | [📁 Módulo 07: Connectivity Verification](./07-Connectivity-Verification/README.md) | [🧠 Quiz](./07-Connectivity-Verification/QUIZ.md) |
 | **8. Network Concepts** | [📁 Módulo 08: ARC & MAC IP](./08-ARC-&-MAC-IP/README.md) | [🧠 Quiz](./08-ARC-&-MAC-IP/QUIZ.md) |
 | **9. Network Concepts** | [📁 Módulo 09: Transport Layer](./09-Transport-Layer/README.md) | [🧠 Quiz](./09-Transport-Layer/QUIZ.md) |
 | **10. Network Concepts** | [📁 Módulo 10: Net Application Services](./10-Net-Application-Services/README.md) | [🧠 Quiz](./10-Net-Application-Services/QUIZ.md) |
+| **11. Network Concepts** | [📁 Módulo 11: Network Devices & Wireless](./11-Network-Devices-and-Wireless/README.md) | [🧠 Quiz](./11-Network-Devices-and-Wireless/QUIZ.md) |
 
 ---
 
